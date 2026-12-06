@@ -1,7 +1,196 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "note": "情报由 GitHub Actions 每日自动抓取（Google News + 多家国内外媒体 RSS）。",
   "items": [
+    {
+      "id": "gc2yadw",
+      "date": "2026-12-05",
+      "topic": "中控仪表",
+      "title": "Volkswagen ID.4 Is Dead: Meet Its New Electric SUV R…",
+      "summary": "Volkswagen ID.4 Is Dead: Meet Its New Electric SUV Replacement&nbsp;&nbsp;",
+      "source": "Motor1.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xOU40MFBSVlJlVE5MSjBfekF1eWk2NUpqVkJ3Tm9UbngxSUczRXhrbDhHU05RcVRLc0o5N3hMTlhCQWIxUjI4QV81RjkzS29MU21DUU5DZ0h4eXB0VnFOcXZpQjNyR2hOaVZiaHA2aW1UV2Z6V3dEekhn?oc=5"
+    },
+    {
+      "id": "g1jgtlt",
+      "date": "2026-12-05",
+      "topic": "舱驾一体",
+      "title": "车联天下确认出席2026高工智能汽车年会，分享舱驾融合与端侧AI落地实践",
+      "summary": "车联天下确认出席2026高工智能汽车年会，分享舱驾融合与端侧AI落地实践&nbsp;&nbsp;",
+      "source": "电子工程专辑EE Times China",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oSl9ENklQLVI3ZWNZeFZXOWFWRTlHYnljQzVIeE9qaDl0dEpwX0hza0xWX1VxVWhIWkpNa3JzWlVKRGlNQzVHWTgxN0dkbzZ3TmhF?oc=5"
+    },
+    {
+      "id": "gr4me65",
+      "date": "2026-12-05",
+      "topic": "舱驾一体",
+      "title": "GGAI《2026-2030中国智能网联汽车发展蓝皮书》，即将重磅发布",
+      "summary": "GGAI《2026-2030中国智能网联汽车发展蓝皮书》，即将重磅发布&nbsp;&nbsp;",
+      "source": "news.qq.com",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nWExqY2tJdTllRmJ6NWlOQW5uYXJaOW1JQnFzenNiUUx1YkpUWEtTd045TVR0eE5GVGo3OGRNRG94SUxQWm91YzVlbFNZaklwMHEwOWJn?oc=5"
+    },
+    {
+      "id": "gyxtywn",
+      "date": "2026-12-03",
+      "topic": "座舱AI",
+      "title": "2026电动汽车充换电行业 AI 应用白皮书：充换电 AI 从演示走向生产落地",
+      "summary": "2026电动汽车充换电行业 AI 应用白皮书：充换电 AI 从演示走向生产落地&nbsp;&nbsp;",
+      "source": "电子工程专辑EE Times China",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1najZaYXBHSUVyTFF4TnFtQ3FwaXBySE9ZNGZkYUE0TjVhRlh6dzhzR0p4MElqaEpkTHZWUkw1bjlGV3NkUnd3RDl1bC1abC1qQm9J?oc=5"
+    },
+    {
+      "id": "g4zgc4l",
+      "date": "2026-12-03",
+      "topic": "座舱AI",
+      "title": "合资SUV的智能化短板，真能被一套座舱补上吗？",
+      "summary": "合资SUV的智能化短板，真能被一套座舱补上吗？&nbsp;&nbsp;",
+      "source": "汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JU1RSRWcwRjRJNDl1eDR2ZDExcjBVbzBOX3lIRUlZaFoxZ3ppUFdIRzNIR3BOOFhNbDhYRnVCV0FucU1kaG5VZERZTjJScVZ2TnBITWVSeEVycHM?oc=5"
+    },
+    {
+      "id": "g435w4l",
+      "date": "2026-12-02",
+      "topic": "中控仪表",
+      "title": "宝马放弃接入新一代苹果CarPlay系统 因数据安全问题",
+      "summary": "宝马放弃接入新一代苹果CarPlay系统 因数据安全问题&nbsp;&nbsp;",
+      "source": "Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa1g1Qml1SlZGR0xGa3FWZUVBREpqN2stNFVfNkEzRkFJa0tSc3BETHhwbm96YlJfQnQyajJnT1dFcnE3XzFFeU1rb0tLcFJPaElFcmI2QlQzU1M2aDBoVVhRTXVVSWk4emRNZjhkTXdhcXRKR2d2RUVZVlN0TDNvS3dfTVB4enJO?oc=5"
+    },
+    {
+      "id": "gz4e1xn",
+      "date": "2026-12-02",
+      "topic": "中控仪表",
+      "title": "These Are the Best New Cars for Technophobes",
+      "summary": "These Are the Best New Cars for Technophobes&nbsp;&nbsp;",
+      "source": "U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XVTlNUnA3UTJ3VklzSE41TDAydzRqRFBFQjRrZXRVTkdmbDU4Z01DQndLQ2RrcnZMaU0wZDJfVllsVXNZSVFnQ0dFOHNBRzN4Wk1ITWVHa0hBZ0REU0Q5dmhaRGZ4Ukl2a3NYMGh6OF80QQ?oc=5"
+    },
+    {
+      "id": "gnpi6ff",
+      "date": "2026-12-02",
+      "topic": "中控仪表",
+      "title": "MG M9 Emerges as India’s Highest-Selling Luxury EV W…",
+      "summary": "MG M9 Emerges as India’s Highest-Selling Luxury EV With Over 3,000 Units Sold as MG SELECT Marks F…",
+      "source": "Telugu Times",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOY2VrbjZXdXhtT2d0RU42V08wM2JfLVRWQXR3VHo1ZXFyVWs2dDRtU1JtWG9yQmFHUlByQmhWMWVKU2toazV3SnJXVnkydGs5Z1NfWmEwNDdMeE1JTHVQamgydWNEcDlTZlpnT2RlNWpxMGpaUllvY2JHUDR0QlJGRXBzZnhMeEZpNHZkM2JmOHl2Y0hzRXlJRUY3UWtPamFWZ09Fb3RNWVFmT09hLWttT3I2cVdPVFk5cDBaNE1PTDJoN3ZjMVFCMkdnV1RSZU9NSjBsTzRFVHNienY1NWhwYzdGcEhKZUNpaEE?oc=5"
+    },
+    {
+      "id": "gudlyzn",
+      "date": "2026-12-02",
+      "topic": "HUD",
+      "title": "AR-HUD抬头显示系统值得买吗？3个维度说清2026年该选谁+FAQ",
+      "summary": "AR-HUD抬头显示系统值得买吗？3个维度说清2026年该选谁+FAQ&nbsp;&nbsp;",
+      "source": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15ak1XZnUtVUZwSnI3cHROdy1mTnpxVGlmNkN1STJBb0MyMEJFemN3OU1FQ3Q1V21EZk5ZVnNlZlVDTTM3UzNaR1NqbEJ0ZXpRT2F2X2xaUVlrSHByY0xR?oc=5"
+    },
+    {
+      "id": "gaptxqd",
+      "date": "2026-12-02",
+      "topic": "HUD",
+      "title": "AR-HUD抬头显示值得买吗？2026年装车155万辆后的3个真相+FAQ",
+      "summary": "AR-HUD抬头显示值得买吗？2026年装车155万辆后的3个真相+FAQ&nbsp;&nbsp;",
+      "source": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkQW1icklLT21SWHVFR0RkTVoxTGI0WFg2THJRSVFUVk92dlJyemEtVlRGcWcyaFUzQjN4WVVtcGdLdmJ5UUl3Ti1SeklULXVScUx2NTF6eWV2Ny1GS1pZ?oc=5"
+    },
+    {
+      "id": "godx163",
+      "date": "2026-12-02",
+      "topic": "座舱AI",
+      "title": "2026广州车展：告别参数内卷 先拿体验说话",
+      "summary": "2026广州车展：告别参数内卷 先拿体验说话&nbsp;&nbsp;",
+      "source": "新浪汽车",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CemNRSzVEUFBZRHIyeXBoZkdxenEyci1yS2lodVNuNUhtTkxER2NjQUlWdXJTZ25kM25mQXRaWFFGRk5iZzNpcFhobnhfcF8zb1FJSFFWYXpDZW1lME4tUlVzR0pLU1RfeEtvUHZYQUNDT2hV?oc=5"
+    },
+    {
+      "id": "g02umof",
+      "date": "2026-12-02",
+      "topic": "座舱AI",
+      "title": "广州车展见证2026车市淘汰赛逻辑之变",
+      "summary": "广州车展见证2026车市淘汰赛逻辑之变&nbsp;&nbsp;",
+      "source": "中青在线",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqeklBQllPUFYxMFhZMHdac1c0ZXZwUEhwX2gtMWN1eVg5amtRcDRMXzFSUVpRRjVPYnh0WWdqWWcyQ3hUYnlUNjRROEF4TEJfVnZ0VklSbzNzSEtFakN2MjJkY1p1SG1ORXJUbXptOVJVZ201Vjk0?oc=5"
+    },
+    {
+      "id": "giixgpf",
+      "date": "2026-12-02",
+      "topic": "座舱AI",
+      "title": "9系纯电新卷王杀出，岚图泰山8日上市来势汹汹",
+      "summary": "9系纯电新卷王杀出，岚图泰山8日上市来势汹汹&nbsp;&nbsp;",
+      "source": "汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UOFJuTWRrblpXenpzVU9JMlVMVS1oY29LZmIwVTZieEw1NzZOQ2I2Mm9jaVV2LXBGc055eEVrckEzX0FBa3pBRHR5LTlRXzZGcldLeWk2RzhDRG8?oc=5"
+    },
+    {
+      "id": "ggn50rr",
+      "date": "2026-12-02",
+      "topic": "座舱AI",
+      "title": "合作邀请函 | 沙利文即将发布《2026年智能座舱AI智能体行业发展白皮书》",
+      "summary": "合作邀请函 | 沙利文即将发布《2026年智能座舱AI智能体行业发展白皮书》",
+      "source": "frostchina.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iWWxrTER3azVJOG9yUk5OZ0J0VE1kQ0cxYndRa2dpY3FWaWk2SHZULU04NEtBY09rNVZMUUZiN2swNWxQdEJjSDZ6aGFITHdHYXZiVHRXUmR5Ykh4YzlyZU5VS3VXQ2NfVnFOczhOZUxwNUQya3cwV3BhUElTT2s?oc=5"
+    },
+    {
+      "id": "guga9b1",
+      "date": "2026-12-02",
+      "topic": "座舱AI",
+      "title": "10-15万带豆包座舱的车哪款最值得入手",
+      "summary": "10-15万带豆包座舱的车哪款最值得入手&nbsp;&nbsp;",
+      "source": "汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ibjYzVEM2dVY1SVNsNE9QM2RMSzd2bVhXMTNoSTRZcmFfZlBqU3ZuRXY4eVcyRmNmNXBVMUw0ZE1fQjB0cG5PclVkTXRIc2diNElSVzEtWHZTT2c?oc=5"
+    },
+    {
+      "id": "gg8gsrn",
+      "date": "2026-12-02",
+      "topic": "舱驾一体",
+      "title": "CES 2027: FORVIA showcases how AI is transforming au…",
+      "summary": "CES 2027: FORVIA showcases how AI is transforming automotive technology&nbsp;&nbsp;",
+      "source": "The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZndoOXpLdFBielBVdVBQaS16SmVjeUYwZ0xDRE9PcXk0VGxqcmI3bmdhblFPYUt5QXpiNXdvVklzWlNmaVZ2MjN6U0M3aFVDQmp6TGo4RWxZWTAtZ0NoWFJSYy1RNmJ1eUZSMDFYZ29YNTlMemJOcmVsVFUyQnAtNFNSSG1KVkY2eXRaMkpnOXU3ekRkcHU3NnhlUzRzU3FwSlNaMGJOZmc5SWhUNno2bTFheXRNOHQxajJGYlZTNHp0ME9OYWtDV3E3NkNwQXZlUHRrSGNncVZZWUND0gHiAUFVX3lxTFA2UmNmUGxCdURMam1ZdUdsMTZKZ0Y5LS1lQWo2eFJ0eVZJSDc3N2tfNFM5U1lnMjQ4aHJFMjQ3R2JfUWM5VmE3ZFM4a0VkaWYtNy1wcmpVTTJuWDFrTDlBZTR3clRlZjd6Q1B1WXlrMGd4UW9Lbk5CbXIzTzdRb0YyTl84bFVOS1RHRjBCX29uaWhRemdDN1h0akpBTmFTeFA1Y00xZGgta0J6WjJ5WHJxNlpKekg0VnpRX0hnT2lUaU9fRm1LWUgxeHM0YXlVODVxNGc2UnNmQTFXZlV2UW1mS2c?oc=5"
+    },
+    {
+      "id": "g7g73sr",
+      "date": "2026-12-01",
+      "topic": "中控仪表",
+      "title": "2026广州车展十大待上市新车 自主冲击高端/豪华品牌亮出王牌",
+      "summary": "2026广州车展十大待上市新车 自主冲击高端/豪华品牌亮出王牌&nbsp;&nbsp;",
+      "source": "太平洋汽车",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yZzdjVC13a3BFbXpWVHAzQXpZVl95bWZETnB5bkttY1kzV0I3MXZOVUxURmRLa0ZkZlE4dlJzQThMcnd1RDhvc1ZpTExhVDVYZmwxSGNQNVNMaFFXWEE?oc=5"
+    },
+    {
+      "id": "gx7w0ht",
+      "date": "2026-12-01",
+      "topic": "舱驾一体",
+      "title": "【IC风云榜候选企业68】锚定架构升级核心矛盾 芯必达以原生定义开辟智能SBC长期主义路径",
+      "summary": "【IC风云榜候选企业68】锚定架构升级核心矛盾 芯必达以原生定义开辟智能SBC长期主义路径&nbsp;&nbsp;",
+      "source": "集微网",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sWDFNTVlvYTF0TGFXcUprTEo5eDdRcUdrdHZpTUQza2pnaVR6MDd3S1A2azJqS0RsR3JtN2M4TmhmSXlmcFVZSXZIMjVQRG5Fb05GOHFR?oc=5"
+    },
+    {
+      "id": "ghx2d6f",
+      "date": "2026-11-30",
+      "topic": "中控仪表",
+      "title": "本周（11.30-12.6）将要上市的新车",
+      "summary": "本周（11.30-12.6）将要上市的新车&nbsp;&nbsp;",
+      "source": "汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12SWRQZGFCdzJ5QlRmXzlYSTJyeEp6a0ExM25hVEdlYnMxbjdxNHZFaURIajdJVnNnZGNRSXBCdzVWRzhKcy15MEF6cXQtNmZKbURmd2plbFF1anM?oc=5"
+    },
+    {
+      "id": "gs5eczh",
+      "date": "2026-11-29",
+      "topic": "座舱AI",
+      "title": "很快， 座舱智能服务将迎来大提升",
+      "summary": "很快， 座舱智能服务将迎来大提升&nbsp;&nbsp;",
+      "source": "雷达财经",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82LU5naG16Y2FzbzBfZ2VNRFNVWXdWWllqcDdMUWhiNDd0dnM0Zm9JYTRnZVBSVkg2SUdaWmtLWk1oMUNNZ1dhOUZqQ0RPcEk?oc=5"
+    },
+    {
+      "id": "gp0k8i0",
+      "date": "2026-11-29",
+      "topic": "舱驾一体",
+      "title": "星驰科技“国际豪爵国际网站”智能计算平台正式发布，开启全域算力新阶段",
+      "summary": "星驰科技“国际豪爵国际网站”智能计算平台正式发布，开启全域算力新阶段&nbsp;&nbsp;",
+      "source": "集微网",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CUG9lSkNaME1JQ3VySkppTENqbUs4eHdwTGlETUVOOHRXdExnUUJaTDBvdFAzQU1uSjlGUG03ODNINnZRa2tRaVFOSHVXdklEQWFJ?oc=5"
+    },
     {
       "id": "gjhhn8t",
       "date": "2026-12-04",
@@ -532,195 +721,6 @@
       "summary": "The Reason Why BMW Won't Use Apple CarPlay Ultra&nbsp;&nbsp;",
       "source": "BGR",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01alR4MndZVFF3dnBaYTAyMDBMQmhnbXMwWkt6eDMwNGxUQ1lPcTdzVEJsTmdLSnJKQkpsdWtySldERW83cVFGUEZiQUdpNlU5X1hYUFVxd25mNXd3cWhnWVoxNXo4TkJUM2lsQklESjhrU3M?oc=5"
-    },
-    {
-      "id": "gw1mkek",
-      "date": "2026-11-30",
-      "topic": "中控仪表",
-      "title": "These Are the Best Cool, Cheap Used Cars",
-      "summary": "These Are the Best Cool, Cheap Used Cars&nbsp;&nbsp;",
-      "source": "U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11c2NaN041dW52SzFQOXpscGc4dGtadDE2RlJGWjFtMzg4c3Y4UE9JTk5paWhZTER6dzR3ckFFYXRzbVMzY0lTRjFlU2dhNXlNS3hBR2hXNk1hVlNNSFo4UGFVMWdUOTY3cjhqT0xteE0?oc=5"
-    },
-    {
-      "id": "gqrq5v1",
-      "date": "2026-11-30",
-      "topic": "舱驾一体",
-      "title": "爆款五杀后，大众汽车收获更多可能",
-      "summary": "爆款五杀后，大众汽车收获更多可能&nbsp;&nbsp;",
-      "source": "网易新闻客户端",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BVHBoenc4ZVUwWUlZR3FaXzZQRXk0RnpzcFVyZDlzS3N5WHdFckdpbFpkSTE0RFh1NXhzY1BWcXBkYlJJd1JMQlpxWlZON3NPLWRwbHRualUwX3gy?oc=5"
-    },
-    {
-      "id": "gm0qpo1",
-      "date": "2026-11-30",
-      "topic": "舱驾一体",
-      "title": "Huaqin, NXP Partner on Automotive HPC Platform",
-      "summary": "Huaqin, NXP Partner on Automotive HPC Platform&nbsp;&nbsp;",
-      "source": "Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeGdpZU1lVHFoeU9iSnBDd1NTNndnREVtTnVJQ053Sm1qQnFxbFR0cWpEQTZ6T0YzemF1dmtsZUIxclZ2MElqbWlEVGZJT2dsbzNUbjlYRF9CenEyQWl4YV94eE1qZGItYzdjdjJ2R2VYVWtOQzZNUm4wZVhBWE5QTW1Kaw?oc=5"
-    },
-    {
-      "id": "gj8rh2j",
-      "date": "2026-11-28",
-      "topic": "座舱AI",
-      "title": "支付宝车载助手3.0发布，助力智能座舱打造下一代可靠可信生活服务",
-      "summary": "支付宝车载助手3.0发布，助力智能座舱打造下一代可靠可信生活服务&nbsp;&nbsp;",
-      "source": "品玩",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHQm54cGg3NGcxZXhwRVRvNVhlM0NDQ3pQYmEzbEw0UHlPcGxTVlIxWWxEYUxJem0zWmlmbG1UWkYzcEdvR0lubA?oc=5"
-    },
-    {
-      "id": "gty3glh",
-      "date": "2026-12-03",
-      "topic": "芯片算力",
-      "title": "装机量逆势增长132.6%，联发科座舱芯片加速突围主流市场",
-      "summary": "装机量逆势增长132.6%，联发科座舱芯片加速突围主流市场&nbsp;&nbsp;",
-      "source": "Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYnBVZFR3Rm5HbFFHelJlYms3T3JXMl8wSnRzUUlDU1VxcVBITmt1VmhfVUhjMldUSTl6N1h2VVFRNGVJTWs3elpSWmpRVU10ZlhCTHR0a3lsbGY0eXJvZ0NXekdwc1AwQWRlbDdwLTg0X3N6VzloZktMOWs4LUlCMkZNZllMc01fR2FR?oc=5"
-    },
-    {
-      "id": "gqhci65",
-      "date": "2026-12-03",
-      "topic": "中控仪表",
-      "title": "【深天马三件事：高层变动、注资调整24.36亿、新增多条业务】PjTime.COM 财经新闻",
-      "summary": "【深天马三件事：高层变动、注资调整24.36亿、新增多条业务】PjTime.COM 财经新闻&nbsp;&nbsp;",
-      "source": "投影时代",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnOWFZclFPZUtncWQ0cUtleVBuVjhMMU9LT3lwYjlldDlxR0FRdVFPNUpTWUF3SGs2aUhRMm9ENHRIR0lCbFhtMHZuRFc1N3pSSWdkS1JKdzNtMm03?oc=5"
-    },
-    {
-      "id": "g7byu37",
-      "date": "2026-12-03",
-      "topic": "中控仪表",
-      "title": "2026 Acura Integra A-Spec Merits A Spin!",
-      "summary": "2026 Acura Integra A-Spec Merits A Spin!&nbsp;&nbsp;",
-      "source": "Osprey Observer",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYkgwVENFbDYtVXQ3aVd2dHRLMHlMVm82RHc5RnlLZGRpa1RZTU9jVlZtVFpuWE1PSlRJRXpXQ3Vnck1CN3VSSFh3dDFJQl9FLURQdkFseDc0Q1VONWVrTnRTVGNxa0p3amVKcWZUQ2ktc09hTDBGRlBiaVdjUXRqTjRUUjNydw?oc=5"
-    },
-    {
-      "id": "g7g1c56",
-      "date": "2026-12-03",
-      "topic": "中控仪表",
-      "title": "Twin-Turbo V6, More Space, High-End Tech: Why The Ne…",
-      "summary": "Twin-Turbo V6, More Space, High-End Tech: Why The New Audi Q7 Is Worth $16,000 More Than A Mazda C…",
-      "source": "CarBuzz",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEaTBhY09qVm1wTUJ2MW5DbHJYUGk1VWUya18zcjNSY29NbHlySTV0MmRhVGV6MTdZNmNHU2Z5T011N0hxWU9aaTYyMzNtX1JLSGpNQzJIdWNyaF9nSVYzYVNiamtteVE?oc=5"
-    },
-    {
-      "id": "gzhx767",
-      "date": "2026-12-03",
-      "topic": "中控仪表",
-      "title": "New iCAUR V27 Looks Like a Land Cruiser, Defender, a…",
-      "summary": "New iCAUR V27 Looks Like a Land Cruiser, Defender, and Bronco Mix, SUV Will Soon Launch in UK&nbsp…",
-      "source": "autoevolution",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOekF3NEdIYVBOVG5jOWtmVkJDRTU4V0FxX2pha2l2enFMYTlhYTY2dloxZDFfbldRNEVscExoV2Znb3FnZzRpeTBPbGVfV1I2a01WMzVQUGNaU1R0RENrdlg3cmNYTDd3alJZOGJZRFgwSnlGZThqWUN0em9NNHpaSENRVlVOaTVXTmRkN0pwOEVueW5GeUJzY3RQaWpOTk8za3YxT3k0VGk0ajVtRWI3WVFqbGx4N2thZkg2ZmpFNHZsM1FWRl9yZVBSSEFJd2c4UGlz?oc=5"
-    },
-    {
-      "id": "gbt6nke",
-      "date": "2026-12-03",
-      "topic": "座舱AI",
-      "title": "中科创达与晶晨半导体携手，基于晶晨半导体V938D SoC打造高性价比车规级智能座舱控制器",
-      "summary": "中科创达与晶晨半导体携手，基于晶晨半导体V938D SoC打造高性价比车规级智能座舱控制器&nbsp;&nbsp;",
-      "source": "同花顺",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1udjd5Z3k4R2hqSWl2NDZQUHNPd3V4WUlMNEh4SmJRRUFQUGhpaTZGZS1aNWV3dGVhRUZuV29RZ2k1VW5qeExGMEQwWW1nSnJJc3VZY3FuWmcxaEwtZGsyM1Nn?oc=5"
-    },
-    {
-      "id": "gnzowt2",
-      "date": "2026-12-03",
-      "topic": "座舱AI",
-      "title": "3nm旗舰座舱芯片上车，深蓝L06智能体验再升级",
-      "summary": "3nm旗舰座舱芯片上车，深蓝L06智能体验再升级&nbsp;&nbsp;",
-      "source": "雷科技",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mWjBWUVdjWTRkY2FtMGN3V1ZaSkR3UHpNdUxaN21SajN5cjlpRkNVM2JEU25GNjRDeGdVME1zakxTckVHandCZzN3U2N4Zw?oc=5"
-    },
-    {
-      "id": "gw40ls2",
-      "date": "2026-12-03",
-      "topic": "座舱AI",
-      "title": "Forvia to Premiere Appning Cockpit at CES 2027",
-      "summary": "Forvia to Premiere Appning Cockpit at CES 2027&nbsp;&nbsp;",
-      "source": "Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83OGdaYVUydGk3aDlyNDVtOEJUcWxZZWF6TmMzU0VCbVFsLXFmTTRhMVVFR2JfMUZ0UzlnUTdyNWp2VTAwR1l0S2Flc1B0V2V5c1BYZE42RUhPUVZGZW1Jd0VsMUpxd0d3Y2JDUE0xemNwd2NZOG1iM3dn?oc=5"
-    },
-    {
-      "id": "g2f0wav",
-      "date": "2026-12-03",
-      "topic": "舱驾一体",
-      "title": "FORVIA to Demonstrate AI-Driven Cockpit Systems at C…",
-      "summary": "FORVIA to Demonstrate AI-Driven Cockpit Systems at CES 2027&nbsp;&nbsp;",
-      "source": "Autocar Professional",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZi1HaEtiRFVVQXBQMDRVNkcwaXlUMGtvQkE5dGNEbHFaX1RsUV85Z2NyS19qMkxkN1pKb1lPMWlURzRUUU1zM2UyMDA0ZDNRMXBsd0VuMHJRUXJlWVQ2NXV1MXpveFBDT21qVjZuTUlwYkVXQkU0SE1YTExUbUg3OVVTNnFSUWNFM0lXekZnLUY2YXpaVzlqS1FyV283Z9IBpgFBVV95cUxNQTZxdmtrUWg3OWcweEh3OWF5bGFvVmFDTWRmZVlHTGNabmU3NkZfeVpmUHJkYlBHMk1XTzdDUS1WeVI2cVBkNWZDOUVsTTJmSkdfa29lTmtZZUk3dXlHRUJwWmlaVTFCQWw0VnFwV0Y1OXFjZjBMVWVhZ1F0aURpMjRndXVZZkVqSWk1NU9qZ2UyUWxIZEJmamVJWHREZHJWYTFvU0tn?oc=5"
-    },
-    {
-      "id": "g6y3uve",
-      "date": "2026-12-03",
-      "topic": "舱驾一体",
-      "title": "Elektrobit to Showcase Intelligent Mobility Technolo…",
-      "summary": "Elektrobit to Showcase Intelligent Mobility Technologies at CES 2027&nbsp;&nbsp;",
-      "source": "Machine Maker",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNzZUWXUtUjZZQ2lDaFoxQ18tcW51eXZkM3VaLTBxNHduTFNzMDc2WVJUVVk3Vzl6MGEtSnFRZlc4MHpPRWIzUDFPSm1ZNlZPdm1jMWRnOHIyYmEtS1BGYXVKSU5hRkM2dGRDaEpiOW5RZktnd01xeXgxeGg5dko3dnQzWXYxdXFhdlFrNEdoQXhtUFBRYXM4SmdINHZYazA1Ny1QSQ?oc=5"
-    },
-    {
-      "id": "gnsy8zh",
-      "date": "2026-12-02",
-      "topic": "芯片算力",
-      "title": "装机量同比增长132.6%，联发科座舱芯片迎来加速增长期",
-      "summary": "装机量同比增长132.6%，联发科座舱芯片迎来加速增长期&nbsp;&nbsp;",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnX1ZLbHN0OHZXd3FKa0tPSTY4VzVndUNiTjJRUU9FOG53TE5fVzJLSmVEejJHSnRxa3RPTEtXNV93N2sySnZ5emNQdzdVbVljbVphTHFOOHcwX3plQ1ZyQzI5ZFlrMFZWRmdLVGpkMUI?oc=5"
-    },
-    {
-      "id": "ggsrsvh",
-      "date": "2026-12-02",
-      "topic": "中控仪表",
-      "title": "宝马放弃接入新一代苹果CarPlay系统 因数据安全问题",
-      "summary": "宝马放弃接入新一代苹果CarPlay系统 因数据安全问题&nbsp;&nbsp;",
-      "source": "凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WSmVxbXhpbTlsMm9GTEM5d1FwNVRlVGpDazk2T1ktYnhOaDcxdk83cm5HOGFlcVU2QnV4RVQzanVyVFhVcTRIdEMybEE?oc=5"
-    },
-    {
-      "id": "geqaxnc",
-      "date": "2026-12-02",
-      "topic": "中控仪表",
-      "title": "新款坦克400上市，售价24.98-31.98万元",
-      "summary": "新款坦克400上市，售价24.98-31.98万元&nbsp;&nbsp;",
-      "source": "汽车之家",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LVkttNEo0WGszNzVYakZpSTY3M0FkQklMM1UwQ2xmc1o4UTlrcmxhNS1YRFpQSkJHZWd6MEtDOEJNLU1uWEd6MllKdi1nT3g2VlNMUHlheUlTSEE?oc=5"
-    },
-    {
-      "id": "gtr6gjm",
-      "date": "2026-12-02",
-      "topic": "HUD",
-      "title": "未来黑科技HUD技术解析：获迈凯伦量产定点",
-      "summary": "未来黑科技HUD技术解析：获迈凯伦量产定点&nbsp;&nbsp;",
-      "source": "汽车之家",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnMi11UXNBYlBXalZUNFM5SDU2WlRJZnlTY0tkV3B1alIwYlhYNkZuelUxc2Y0TjItdVBMNGJvekVQLW5zRFg3Z2prXzNTUzJ5aTEzY3JMMDk5bEVpUmtBMmJvb2dRTnhuQXZ3?oc=5"
-    },
-    {
-      "id": "gh9xfcm",
-      "date": "2026-12-02",
-      "topic": "舱驾一体",
-      "title": "Why Is the Advanced Gear Shifter System Market Becom…",
-      "summary": "Why Is the Advanced Gear Shifter System Market Becoming a Key&nbsp;&nbsp;",
-      "source": "openPR.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX0Jubzh4eXhBeHYwZXN6WEYyMjlMZzMxZFlVLUhIZGNiaVE4WnpHNDBudnU1bGhwb05CYUZnYVVqbGtZR2EtRTdkWlZ5SHJUa3BLY2RuSExOX1hHRUN4bzEycjN4bTIzcVB1dFpxdjV6OHZVaTc3bllQVjVfX0I5WTVlaTZoY3VaWDdpODlaSTZ1THowbTZpS3Z3UVBHdw?oc=5"
-    },
-    {
-      "id": "gyc0erd",
-      "date": "2026-12-01",
-      "topic": "HUD",
-      "title": "AR实景导航和AR-HUD到底差在哪？3个维度说透，选错白花上万+FAQ",
-      "summary": "AR实景导航和AR-HUD到底差在哪？3个维度说透，选错白花上万+FAQ&nbsp;&nbsp;",
-      "source": "手机新浪网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFNS1Xc01ZTGRMTzVxU3FGQXJ4UG5xYVFoTkFESDFESnJLTG9VY2poSk94bHFHRlpEWFJqYXBQZlFDTmttSE5hZ3JzQlE0S1BiQ0xhcE5jOGFjN0N5QjdTbnV0SzFOR0xCNjg5djVSS0xhUQ?oc=5"
-    },
-    {
-      "id": "gz2pqp2",
-      "date": "2026-12-01",
-      "topic": "座舱AI",
-      "title": "阿里云与德赛西威达成AI框架战略合作",
-      "summary": "阿里云与德赛西威达成AI框架战略合作&nbsp;&nbsp;",
-      "source": "电商派",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BNEVvSDdXTl90aXY4ak5rLUxfM3BTNFBDclBIcXhRRTg1LVZkTngweHhQX2tOTzl3REVnWHBIb1ZPMWdlbEFJcmp6Yl9ha3pKZ0dnWFBKVlBuaml4UkZmSg?oc=5"
     }
   ]
 }
